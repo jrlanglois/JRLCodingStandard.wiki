@@ -1,9 +1,20 @@
 ## Single Whitespace Line Rules
 
-If a condition is computed before an `if` is comprised of a single line of code, butt the code against the conditonal.
+If a condition is computed before an `if` and is comprised of a single line of code, butt the code against the conditional.
 ```
 const bool test = somethingHappened() && somethingElseHappened();
 if (test)
+{
+    //Do something important.
+}
+```
+
+If a condition is computed before an `if` and is comprised of multiple lines of code, insert a space before the conditional.
+```
+const bool foo = somethingHappened() && somethingElseHappened();
+const bool bar = otherStuffHappened() && weNeededMoreChecks();
+
+if (foo && bar)
 {
     //Do something important.
 }
