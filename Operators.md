@@ -7,9 +7,29 @@ const ComplexType* pointerToComplexType = &otherComplexType;
 void foo (const Bar& bar);
 ```
 
-### Not Operator Rules
+### General Operator Rules
 
-Always insert a space after the `!` operator.
+Put spaces before and after free-standing operators.
+```
+int a = 1, int b = 2;
+const int c = a + b;
+```
+```
+int a = 1;
+a += 1;
+a -= 1;
+a <<= 1;
+a >>= 1;
+```
+```
+int a = 0;
+for (int i = 0; i < 100; ++i)
+    a = i;
+```
+
+### Not-Operator Rules
+
+Always insert a space after the `!`-operator.
 ```
 if (! someCondition)
 {
