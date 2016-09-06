@@ -1,0 +1,24 @@
+# Language
+
+## Encoding
+
+For all compilers, old and new, comments and code must be written in [ASCII](https://en.wikipedia.org/wiki/ASCII). There is no guarantee that a compiler will work fine with just any code page - some even throw warnings! (e.g.: [Microsoft Visual Studio C4819](https://msdn.microsoft.com/en-us/library/ms173715.aspx))
+
+### Reasoning 
+
+You definitely don't want to pick up source code and have to port it to an old compiler, only to waste time fixing encoding.
+
+## Spelling
+
+Comments and code must be written using [Canadian English](https://en.wikipedia.org/wiki/Canadian_English), favouring the British side of spelling.
+
+### Suffixes
+
+* `-our` as in _colour_, instead of _color_
+* `-ise` as in _vectorise_, instead of _vectorize_
+* `-tre` as in _centre_, instead of _center_
+
+### Other Miscellaneous Word Examples
+
+* _travelling_ instead of _traveling_
+* _grey_ instead of _gray_
