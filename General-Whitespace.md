@@ -1,5 +1,3 @@
-# General Whitespace
-
 ## Tabs vs Spaces
 
 It's simple: **no tabs**. Instead, use 4 spaces.
