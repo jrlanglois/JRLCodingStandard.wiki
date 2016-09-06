@@ -1,0 +1,74 @@
+# General Whitespace
+
+## Tabs vs Spaces
+
+It's simple: **no tabs**. Instead, use 4 spaces.
+
+### Reasoning 
+
+To allow for my particular formatting and placement styles, and enforcing consistency across all text editors and IDEs.
+
+## Braces
+
+[Allman style](https://en.wikipedia.org/wiki/Indent_style#Allman_style), where curly brackets are on a separate line.
+
+```
+int foo()
+{
+    if (somethingHappened())
+    {
+        static int foo = 0;
+        ++foo;
+        return foo;
+    }
+
+    return 0;
+}
+```
+
+## Word Wrapping
+
+Disable this feature in your editor.
+
+### Reasoning
+
+* You're throwing out consistent formatting when using word wrapping
+* You make it difficult for others to read your code if they do not use that feature
+
+Aim to have all of the precious text you spend your valuable time on looking the exact same, no matter where you bring it.
+
+## Column Limitation
+
+I am not a real fan of such a limit, but I do prefer keeping code within a half-window's space in an HD resolution view (as I typically have two code files open side-by-side).
+
+If a group of lines are too long, it may indicate a higher-order breakdown; by splitting the code into multiple lines,   multiple functions, etc...
+
+## General Formatting
+
+Variables, functions and enumerator definitions are to be `camelCase`. All other identifiers are to be formatted in `PascalCase`.
+```
+enum MyEnumeration
+{
+    valueA,
+    valueB
+};
+
+class Foo
+{
+public:
+    void bar();
+};
+```
+
+## Parentheses
+
+Insert a single space before an open parenthesis, unless the pair of parentheses are empty.
+```
+void foo()
+{
+}
+
+void foo (int a, int b)
+{
+}
+```
