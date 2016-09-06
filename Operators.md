@@ -3,7 +3,7 @@
 Consider the `*` and `&` operator as part of the type, and declare types as such:
 ```
 const std::vector<int>& referenceToVector = otherVector;
-const ComplexType* pointerToType = otherComplexType;
+const ComplexType* pointerToType = &otherComplexType;
 void foo (const Bar& bar);
 ```
 
