@@ -31,7 +31,7 @@ else
 ```
 
 ## Assignment in Condition
-The only time it is valid to assign in a condition is to store a temporary pointer.
+The only time it is valid to assign in a variable in a condition is to store a temporary pointer.
 
 ```
 if (ComplexClass* instance = getInstance())
