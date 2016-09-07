@@ -25,7 +25,7 @@ for (int i = 0; i < 100; ++i)
     a = i;
 ```
 
-## 
+## Increment and Decrement Operators
 
 Pre-increment and pre-decrement operators are always to be preceded by a space, but not followed by one.
 ```c++
@@ -40,6 +40,10 @@ int a = 0;
 a--;
 runSomething (a++);
 ```
+
+### General Rules
+
+Always use pre-increment and pre-decrement unless the conditions warrant a post-increment or post-decrement.
 
 ## Not-Operator Rules
 
