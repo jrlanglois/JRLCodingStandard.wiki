@@ -7,7 +7,7 @@
 * Only use one space after the `class` and `struct` specifier
 * Only use one space before and after the base-list's `:`
 
-```
+```c++
 class Foo : public Bar,
             public SomethingUseful,
             protected OtherBar,
@@ -24,7 +24,7 @@ Some 3rd party libraries have macros to help with this pattern:
 * [JUCE](https://www.juce.com/): [`JUCE_DECLARE_NON_COPYABLE`](https://github.com/julianstorer/JUCE/blob/master/modules/juce_core/system/juce_PlatformDefs.h#L197-L223)
 * [QT](https://www.qt.io/): [`Q_DISABLE_COPY`](https://doc.qt.io/qt-5/qobject.html#Q_DISABLE_COPY)
 
-```
+```c++
 class IAmCopyable
 {
 public:
