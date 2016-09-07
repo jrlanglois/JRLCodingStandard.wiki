@@ -18,8 +18,8 @@ Comments and code must be written using [Canadian English](https://en.wikipedia.
 
 ### Other Miscellaneous Word Examples
 
-* _travelling_ instead of _traveling_
-* _grey_ instead of _gray_
+* Use _travelling_ instead of _traveling_
+* Use _grey_ instead of _gray_
 
 ## General Formatting
 
