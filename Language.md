@@ -12,9 +12,10 @@ Comments and code must be written using [Canadian English](https://en.wikipedia.
 
 ### Suffixes
 
-* `-our` as in _colour_, instead of _color_
-* `-ise` as in _vectorise_, instead of _vectorize_
-* `-tre` as in _centre_, instead of _center_
+* Use `-our` as in _colour_, instead of _color_
+* Use `-ise` as in _vectorise_, instead of _vectorize_.
+** Includes variations of `-ise`: `-ising`, `-isable`, `-ises`, `-isation, etc...
+* Use `-tre` as in _centre_, instead of _center_
 
 ### Other Miscellaneous Word Examples
 
