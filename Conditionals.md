@@ -40,6 +40,8 @@ else
     logMessage("Something failed.");
 ```
 
+See [assignment rules](https://github.com/jrlanglois/TheJRLCodingStandard/wiki/Operators#storing-temporary-pointers-for-conditionals) for more details.
+
 ## Single Whitespace Line Rules
 
 If a condition is computed before an `if` and is comprised of a single line of code, butt the code up against the conditional.
