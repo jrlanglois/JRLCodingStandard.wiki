@@ -1,4 +1,4 @@
-### Address-of and Dereference Operator Rules 
+## Address-of and Dereference Operator Rules 
 
 Consider the `*` and `&` operator as part of the type, and declare types as such:
 ```
@@ -7,7 +7,7 @@ const ComplexType* pointerToComplexType = &otherComplexType;
 void foo (const Bar& bar);
 ```
 
-### General Operator Rules
+## General Operator Rules
 
 Put spaces before and after free-standing operators.
 ```
@@ -25,7 +25,7 @@ for (int i = 0; i < 100; ++i)
     a = i;
 ```
 
-### Not-Operator Rules
+## Not-Operator Rules
 
 Always insert a space after the `!`-operator.
 ```
@@ -35,7 +35,7 @@ if (! someCondition)
 }
 ```
 
-### Storing Temporary Pointers for Conditionals
+## Storing Temporary Pointers for Conditionals
 
 Always assign temporary pointers in the conditional to try and avoid possible nullptr dereferences.
 
