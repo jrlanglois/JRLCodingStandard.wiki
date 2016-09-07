@@ -19,3 +19,13 @@ if (foo && bar)
     //Do something important.
 }
 ```
+
+## Assignment in Condition
+The only time it is valid to assign in a condition is to store a temporary pointer.
+
+```
+if (ComplexClass* instance = getInstance())
+   instance->doSomethingImportant();
+else
+    logMessage("Something failed.");
+```
