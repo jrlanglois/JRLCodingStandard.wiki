@@ -1,3 +1,45 @@
+## Formatting Rules
+
+If the conditionals spans more than one line, wrap all associated bodies in curly braces.
+
+```
+//Do this:
+if (foo == 3)
+{
+    doSomething();
+    updateSomething();
+}
+else if (foo == 5)
+{
+    doSomethingElse();
+}
+else
+{
+    logSomething();
+}
+
+//...NOT this:
+if (foo == 3)
+{
+    doSomething();
+    updateSomething();
+}
+else if (foo == 5)
+    doSomethingElse();
+else
+    logSomething();
+```
+
+## Assignment in Condition
+The only time it is valid to assign in a condition is to store a temporary pointer.
+
+```
+if (ComplexClass* instance = getInstance())
+   instance->doSomethingImportant();
+else
+    logMessage("Something failed.");
+```
+
 ## Single Whitespace Line Rules
 
 If a condition is computed before an `if` and is comprised of a single line of code, butt the code up against the conditional.
@@ -18,14 +60,4 @@ if (foo && bar)
 {
     //Do something important.
 }
-```
-
-## Assignment in Condition
-The only time it is valid to assign in a condition is to store a temporary pointer.
-
-```
-if (ComplexClass* instance = getInstance())
-   instance->doSomethingImportant();
-else
-    logMessage("Something failed.");
 ```
