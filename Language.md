@@ -20,3 +20,20 @@ Comments and code must be written using [Canadian English](https://en.wikipedia.
 
 * _travelling_ instead of _traveling_
 * _grey_ instead of _gray_
+
+## General Formatting
+
+Variables, functions and enumerator definitions are to be `camelCase`. All other identifiers are to be formatted in `PascalCase`.
+```
+enum MyEnumeration
+{
+    valueA,
+    valueB
+};
+
+class Foo
+{
+public:
+    void bar();
+};
+```
