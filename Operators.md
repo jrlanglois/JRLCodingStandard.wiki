@@ -48,9 +48,3 @@ if (! someCondition)
     //Do something important.
 }
 ```
-
-## Storing Temporary Pointers for Conditionals
-
-Always assign temporary pointers in the conditional to try and avoid possible nullptr dereferences.
-
-See the [formatting rules](https://github.com/jrlanglois/TheJRLCodingStandard/wiki/Conditionals#assignment-in-condition) for more details.
