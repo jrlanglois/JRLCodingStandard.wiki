@@ -14,7 +14,7 @@ Comments and code must be written using [Canadian English](https://en.wikipedia.
 
 * Use `-our` as in _colour_, instead of _color_
 * Use `-ise` as in _vectorise_, instead of _vectorize_.
-** Includes variations of `-ise`: `-ising`, `-isable`, `-ises`, `-isation, etc...
+  * Applies to all variations of `-ise`, such as `-ising`, `-isable`, `-ises` and `-isation`.
 * Use `-tre` as in _centre_, instead of _center_
 
 ### Other Miscellaneous Word Examples
