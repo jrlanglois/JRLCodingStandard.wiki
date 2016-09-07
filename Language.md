@@ -25,7 +25,7 @@ Comments and code must be written using [Canadian English](https://en.wikipedia.
 ## General Formatting
 
 Variables, functions and enumerator definitions are to be `camelCase`. All other identifiers are to be formatted in `PascalCase`.
-```
+```c++
 enum MyEnumeration
 {
     valueA,
