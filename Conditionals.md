@@ -1,6 +1,6 @@
 ## Formatting Rules
 
-If the conditionals spans more than one line, wrap all associated bodies in curly braces.
+If the conditionals span more than one line, wrap all associated bodies in curly braces.
 
 ```
 //Do this:
