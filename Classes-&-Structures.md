@@ -15,3 +15,49 @@ class Foo : public Bar,
 {
 };
 ```
+
+### Copyability
+
+Always disallow copyability, unless the design expects it. If it is an expected behaviour, then fill in all of the copying methods: copy constructor and `operator=`, and `move` editions if possible.
+
+```
+class IAmCopyable
+{
+public:
+    Foo();
+    Foo (const Foo& other);
+    Foo& operator= (const Foo& other);
+
+    int bar;
+};
+
+Foo::Foo() :
+    bar (0)
+{
+}
+
+Foo::Foo (const Foo& other) :
+    bar (other.bar)
+{
+}
+
+Foo& Foo::operator= (const Foo& other)
+{
+    if (this != &other)
+        bar = other.bar;
+
+    return *this;
+}
+
+class NotCopyable
+{
+public:
+    NotCopyable() : bar (0) { }
+
+private:
+    int bar;
+
+    NotCopyable (const NotCopyable& other);
+    NotCopyable& operator= (const NotCopyable& other);
+};
+```
