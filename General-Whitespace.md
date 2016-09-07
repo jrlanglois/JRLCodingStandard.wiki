@@ -41,23 +41,6 @@ I am not a real fan of such a limit, but I do prefer keeping code within a half-
 
 If a group of lines are too long, it may indicate a higher-order breakdown; by splitting the code into multiple lines,   multiple functions, etc...
 
-## General Formatting
-
-Variables, functions and enumerator definitions are to be `camelCase`. All other identifiers are to be formatted in `PascalCase`.
-```
-enum MyEnumeration
-{
-    valueA,
-    valueB
-};
-
-class Foo
-{
-public:
-    void bar();
-};
-```
-
 ## Parentheses
 
 Insert a single space before an open parenthesis, unless the pair of parentheses are empty.
