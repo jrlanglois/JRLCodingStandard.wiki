@@ -25,17 +25,19 @@ for (int i = 0; i < 100; ++i)
     a = i;
 ```
 
-Pre-increment operators are always to be preceded by a space, but not followed by one.
+## 
+
+Pre-increment and pre-decrement operators are always to be preceded by a space, but not followed by one.
 ```c++
 int a = 0;
 for (int i = 0; i < 100; ++i)
     a = i;
 ```
 
-Post-increment operators are not to have a space preceding or following them.
+Post-increment and post-decrement operators are not to have a space preceding or following them.
 ```c++
 int a = 0;
-a++;
+a--;
 runSomething (a++);
 ```
 
