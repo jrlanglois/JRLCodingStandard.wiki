@@ -43,7 +43,12 @@ runSomething (a++);
 
 ### General Rules
 
-Always use pre-increment and pre-decrement unless the conditions warrant a post-increment or post-decrement.
+Always use pre-increment and pre-decrement operators unless the conditions warrant a post-increment or post-decrement operator.
+
+```c++
+for (int i = 0; i < 100; ++i)
+    doSomething();
+```
 
 ## Not-Operator Rules
 
