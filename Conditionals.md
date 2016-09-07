@@ -1,15 +1,15 @@
 ## Formatting Rules
 
-If the conditionals span more than one line, wrap all associated bodies in curly braces.
+If a statement's body spans more than one line, wrap all associated statement bodies in curly braces.
 
 ```C++
 //Do this:
-if (foo == 3)
+if (foo == "okay")
 {
     doSomething();
     updateSomething();
 }
-else if (foo == 5)
+else if (foo == "neato")
 {
     doSomethingElse();
 }
@@ -19,12 +19,23 @@ else
 }
 
 //...NOT this:
-if (foo == 3)
+if (foo == "okay")
 {
     doSomething();
     updateSomething();
 }
-else if (foo == 5)
+else if (foo == "neato")
+    doSomethingElse();
+else
+    logSomething();
+```
+
+But, if all statement bodies are one liners, put them on separate lines and don't use braces.
+
+```C++
+if (foo == "okay")
+    doSomething();
+else if (foo == "neato")
     doSomethingElse();
 else
     logSomething();
