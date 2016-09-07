@@ -1,4 +1,4 @@
-### Inherited Class Formatting
+## Inherited Class Formatting
 
 * Format your classes' and structures' inherited objects in one column.
 * Sort the inherited objects from broadest to tightest scope.
@@ -16,7 +16,7 @@ class Foo : public Bar,
 };
 ```
 
-### Copyability
+## Copyability
 
 Always disallow copyability, unless the design expects it. If it is an expected behaviour, then fill in all of the copying methods: copy constructor and `operator=`, and `move` editions if possible.
 
