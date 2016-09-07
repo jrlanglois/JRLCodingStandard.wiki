@@ -1,4 +1,4 @@
-### No Hungarian Notation
+## No Hungarian Notation
 
 Do not use Hungarian notation.
 
