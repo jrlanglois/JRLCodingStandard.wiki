@@ -39,7 +39,7 @@ Always assign temporary pointers in the conditional to try and avoid possible nu
 if (ComplexClass* instance = getInstance())
    instance->doSomethingImportant();
 else
-    logMessage("Something failed.");
+    logMessage ("Something failed.");
 ```
 
 ## Single Whitespace Line Rules
