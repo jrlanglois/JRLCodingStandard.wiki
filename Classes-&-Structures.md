@@ -1,6 +1,6 @@
 ## Declarations
 
-Class/structure declarations are done on one line, with the body starting on the next line
+Class/structure declarations are done on one line, with the body starting on the next line.
 
 ```
 struct ComposedObject
