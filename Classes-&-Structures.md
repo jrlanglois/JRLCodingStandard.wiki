@@ -72,7 +72,10 @@ Foo& Foo::operator= (const Foo& other)
 class NotCopyable
 {
 public:
-    NotCopyable() : bar (0) { }
+    NotCopyable() :
+        bar (0)
+    {
+    }
 
 private:
     int bar;
