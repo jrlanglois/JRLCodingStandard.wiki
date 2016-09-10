@@ -5,13 +5,18 @@
 * Sort the scope alphabetically
 * Always respecify the scope.
 * Only use one space after the `class` and `struct` specifier
-* Only use one space before and after the base-list's `:`
+* Only use one space before and after the colon `:`, separating the class declaration and the base-list
 
 ```c++
 class Foo : public Bar,
             public SomethingUseful,
             protected OtherBar,
             private Rebar
+{
+};
+
+template<typename Type>
+class Thing : public Type
 {
 };
 ```
