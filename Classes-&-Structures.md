@@ -21,7 +21,7 @@ class Thing : public Type
 * Sort the scope alphabetically
 * Always respecify the scope.
 * Only use one space after the `class` and `struct` specifier
-* Only use one space before and after the colon `:`, separating the class declaration and the base-list
+* Only use one space before and after the colon (`:`) which is separating the class declaration and the base-list.
 
 ```c++
 class Foo : public Bar,
