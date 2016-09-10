@@ -1,3 +1,19 @@
+## Declarations
+
+Class/structure declarations are done on one line, with the body starting on the next line
+
+```
+struct ComposedObject
+{
+    int x, y;
+};
+
+template<typename Type>
+class Thing : public Type
+{
+};
+```
+
 ## Inherited Class Formatting
 
 * Format your classes' and structures' inherited objects in one column.
@@ -12,11 +28,6 @@ class Foo : public Bar,
             public SomethingUseful,
             protected OtherBar,
             private Rebar
-{
-};
-
-template<typename Type>
-class Thing : public Type
 {
 };
 ```
