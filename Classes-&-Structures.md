@@ -44,30 +44,26 @@ Some 3rd party libraries have macros to help with this pattern:
 class IAmCopyable
 {
 public:
-    Foo();
-    Foo (const Foo& other);
-    Foo& operator= (const Foo& other);
+    IAmCopyable() :
+        bar (0)
+    {
+    }
+
+    IAmCopyable(const IAmCopyable& other) :
+        bar (other.bar)
+    {
+    }
+
+    IAmCopyable& operator= (const IAmCopyable& other)
+    {
+        if (this != &other)
+            bar = other.bar;
+
+        return *this;
+    }
 
     int bar;
 };
-
-Foo::Foo() :
-    bar (0)
-{
-}
-
-Foo::Foo (const Foo& other) :
-    bar (other.bar)
-{
-}
-
-Foo& Foo::operator= (const Foo& other)
-{
-    if (this != &other)
-        bar = other.bar;
-
-    return *this;
-}
 
 class NotCopyable
 {
@@ -80,6 +76,7 @@ public:
 private:
     int bar;
 
+    //Note the placing of these functions in the private section of your class
     NotCopyable (const NotCopyable& other);
     NotCopyable& operator= (const NotCopyable& other);
 };
