@@ -34,7 +34,7 @@ class Foo : public Bar,
 
 ## Copyability
 
-Always disallow copyability, unless the design expects it. If it is an expected behaviour, then fill in all of the copying methods: copy constructor and `operator=`, and `move` editions if possible.
+Always disallow copyability, unless the design expects it. If it is an expected behaviour, then manually fill in all of the copying methods: copy constructor and `operator=`, and `move` editions if possible.
 
 Some 3rd party libraries have macros to help with this pattern:
 * [JUCE](https://www.juce.com/): [`JUCE_DECLARE_NON_COPYABLE`](https://github.com/julianstorer/JUCE/blob/master/modules/juce_core/system/juce_PlatformDefs.h#L197-L223)
