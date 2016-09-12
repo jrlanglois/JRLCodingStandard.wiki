@@ -49,7 +49,7 @@ public:
     {
     }
 
-    IAmCopyable(const IAmCopyable& other) :
+    IAmCopyable (const IAmCopyable& other) :
         bar (other.bar)
     {
     }
