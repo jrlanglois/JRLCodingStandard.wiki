@@ -12,15 +12,15 @@ Comments and code must be written using [Canadian English](https://en.wikipedia.
 
 ### Suffixes
 
-* Use `-our` as in _colour_, instead of _color_
+* Use `-our` as in _colour_, instead of _color_.
 * Use `-ise` as in _vectorise_, instead of _vectorize_.
   * Applies to all variations of `-ise`, such as `-ising`, `-isable`, `-ises` and `-isation`.
-* Use `-tre` as in _centre_, instead of _center_
+* Use `-tre` as in _centre_, instead of _center_.
 
 ### Other Miscellaneous Word Examples
 
-* Use _travelling_ instead of _traveling_
-* Use _grey_ instead of _gray_
+* Use _travelling_ instead of _traveling_.
+* Use _grey_ instead of _gray_.
 
 ## General Formatting
 
