@@ -1,6 +1,6 @@
-A place describing my personal coding standard in detail... perhaps in more detail than most would care about!
+A place describing my personal coding standard in detail, with the intent of highlighting all macroscopic and microscopic parts of placement I prefer with utmost pedanticism.
 
-Note that the coding standard is C/C++ biased, but is in fact intended to be generalised enough to apply to any C-influenced language.
+The coding standard is C/C++ biased, but is written in the hopes being generalised enough to apply to any C-influenced language.
 
 ## Influences
 
