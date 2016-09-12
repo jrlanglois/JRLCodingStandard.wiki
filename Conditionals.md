@@ -44,7 +44,7 @@ else
 ## Assignment in Condition
 The only time it is valid to assign a variable in a condition is to store a temporary pointer.
 
-Always assign temporary pointers in the conditional to try and avoid possible nullptr dereferences.
+Always assign temporary pointers in the conditional to try and avoid possible `nullptr` dereferences.
 
 ```C++
 if (ComplexClass* instance = getInstance())
