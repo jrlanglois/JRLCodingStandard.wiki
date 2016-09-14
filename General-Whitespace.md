@@ -14,7 +14,7 @@ Configure all of your systems to use CRLF, only. This is to be absolutely sure y
 
 [Allman style](https://en.wikipedia.org/wiki/Indent_style#Allman_style), where curly brackets are on a separate line.
 
-```
+```c++
 int foo()
 {
     if (somethingHappened())
@@ -48,7 +48,7 @@ If a group of lines are too long, it may indicate a higher-order breakdown; by s
 ## Parentheses
 
 Insert a single space before an open parenthesis, unless the pair of parentheses are empty.
-```
+```c++
 void foo()
 {
 }
