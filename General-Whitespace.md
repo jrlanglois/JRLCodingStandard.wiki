@@ -2,13 +2,13 @@
 
 It's simple: **no tabs**. Instead, use 4 spaces.
 
-## Newline/Line Ending
-
-Configure all of your systems to use CRLF, only. This is to be absolutely sure your code will compile on Windows compilers.  All *nix IDEs are compatible with it, and [git has some settings to help cope with it](https://github.com/jrlanglois/TheJRLCodingStandard/wiki/General-Whitespace/_edit).
-
 ### Reasoning 
 
 To allow for my particular formatting and placement styles, and enforcing consistency across all text editors and IDEs.
+
+## Newline/Line Ending
+
+Configure all of your systems to use CRLF, only. This is to be absolutely sure your code will compile on Windows compilers.  All *nix IDEs are compatible with it, and [git has some settings to help cope with it](https://github.com/jrlanglois/TheJRLCodingStandard/wiki/General-Whitespace/_edit).
 
 ## Braces
 
