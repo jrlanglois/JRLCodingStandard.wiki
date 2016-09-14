@@ -52,7 +52,7 @@ for (int i = 0; i < 100; ++i)
 
 ## Not-Operator Rules
 
-Always insert a space after the **NOT** operator (i.e.: `operator !()`)
+Always insert a space after the **NOT** operator (i.e.: `operator!()`)
 ```c++
 if (! someCondition)
 {
