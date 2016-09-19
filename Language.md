@@ -35,6 +35,10 @@ enum MyEnumeration
 class Foo
 {
 public:
-    void bar();
+    virtual int getBar() const
+    {
+        static const int bar = 4;
+        return bar;
+    }
 };
 ```
