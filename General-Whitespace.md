@@ -1,3 +1,14 @@
+## Word Wrapping
+
+Disable this feature in your editor.
+
+### Reasoning
+
+* You're throwing out consistent formatting when using word wrapping.
+* You make it difficult for others to read your code if they do not use that feature.
+
+Aim to have all of the precious text you spend your valuable time on looking the exact same, no matter where you bring it.
+
 ## Tabs vs Spaces
 
 It's simple: **no tabs**. Instead, use 4 spaces.
@@ -27,17 +38,6 @@ int foo()
     return 0;
 }
 ```
-
-## Word Wrapping
-
-Disable this feature in your editor.
-
-### Reasoning
-
-* You're throwing out consistent formatting when using word wrapping.
-* You make it difficult for others to read your code if they do not use that feature.
-
-Aim to have all of the precious text you spend your valuable time on looking the exact same, no matter where you bring it.
 
 ## Column Limitation
 
