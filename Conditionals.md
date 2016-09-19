@@ -44,9 +44,9 @@ else
 That is, unless you're denoting a consistent pattern.
 
 ```C++
-if (foo == "abc")    return 0;
-if (foo == "defgh")  return 1;
-if (foo == "hijklm") return 2;
+if (foo == "abc")          return 0;
+else if (foo == "defgh")   return 1;
+else if (foo == "hijklm")  return 2;
 
 return -1;
 ```
