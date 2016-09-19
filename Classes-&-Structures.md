@@ -2,7 +2,7 @@
 
 Class/structure declarations are done on one line, with the body starting on the next line.
 
-```
+```c++
 struct ComposedObject
 {
     int x, y;
@@ -24,7 +24,7 @@ class Thing : public Type
 * Only use one space before and after the colon (`:`) which is separating the class declaration and the base-list.
 * Always place the comma after the `class`/`struct` name.
 
-```C++
+```c++
 class Foo : public Bar,
             public SomethingUseful,
             protected OtherBar,
