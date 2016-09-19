@@ -87,4 +87,4 @@ private:
 
 Whatever you do, don't hurt your designs by creating a base-class to designate copyability or cloneability! Ask yourself what it means to be copyable, and let high-level classes to generate non-copyable objects for you.
 
-Example: [Factory Pattern](https://en.wikipedia.org/wiki/Factory_method_pattern)
+Example: Use the [Factory Pattern](https://en.wikipedia.org/wiki/Factory_method_pattern)
