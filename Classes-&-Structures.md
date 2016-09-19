@@ -22,8 +22,9 @@ class Thing : public Type
 * Always respecify the scope.
 * Only use one space after the `class` and `struct` specifier.
 * Only use one space before and after the colon (`:`) which is separating the class declaration and the base-list.
+* Always place the comma after the `class`/`struct` specifier.
 
-```c++
+```C++
 class Foo : public Bar,
             public SomethingUseful,
             protected OtherBar,
