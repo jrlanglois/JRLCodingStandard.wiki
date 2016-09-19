@@ -82,3 +82,6 @@ private:
     NotCopyable& operator= (const NotCopyable& other);
 };
 ```
+
+> Whatever you do, don't hurt your designs by creating a base-class to designate copyability or cloneability!
+
