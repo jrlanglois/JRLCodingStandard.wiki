@@ -9,7 +9,7 @@ if (foo == "okay")
     doSomething();
     updateSomething();
 }
-else if (foo == "neato")
+else if (bar == "neato")
 {
     doSomethingElse();
 }
@@ -24,7 +24,7 @@ if (foo == "okay")
     doSomething();
     updateSomething();
 }
-else if (foo == "neato")
+else if (bar == "neato")
     doSomethingElse();
 else
     logSomething();
@@ -35,10 +35,20 @@ But, if all statement bodies are one liners, put them on separate lines and don'
 ```C++
 if (foo == "okay")
     doSomething();
-else if (foo == "neato")
+else if (bar == "neato")
     doSomethingElse();
 else
     logSomething();
+```
+
+That is, unless you're denoting a consistent pattern.
+
+```C++
+if (foo == "abc")    return 0;
+if (foo == "defgh")  return 1;
+if (foo == "hijklm") return 2;
+
+return -1;
 ```
 
 ## Assignment in Condition
