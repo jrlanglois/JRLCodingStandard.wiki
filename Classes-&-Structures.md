@@ -83,5 +83,6 @@ private:
 };
 ```
 
-> Whatever you do, don't hurt your designs by creating a base-class to designate copyability or cloneability!
+### Warning
 
+Whatever you do, don't hurt your designs by creating a base-class to designate copyability or cloneability! You will be racking your brain unnecessarily trying to solve diamond inheritance.
