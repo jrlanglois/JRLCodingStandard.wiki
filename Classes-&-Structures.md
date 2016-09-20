@@ -92,4 +92,8 @@ private:
 
 Whatever you do, don't hurt your designs by creating a base-class to designate copyability or cloneability! Ask yourself what it means to be copyable, and design high-level classes to generate non-copyable objects for consumers of your code.
 
-Example: Use the [Factory Pattern](https://en.wikipedia.org/wiki/Factory_method_pattern)
+Good example:
+* Use the [Factory Pattern](https://en.wikipedia.org/wiki/Factory_method_pattern)
+
+Poor example:
+* [`boost::noncopyable`](http://www.boost.org/doc/libs/master/libs/core/doc/html/core/noncopyable.html)
