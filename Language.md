@@ -5,7 +5,7 @@ For all compilers, old and new, comments and code must be written in [ASCII](htt
 ### Reasoning 
 
 You definitely don't want to pick up source code and have to port it to an old compiler, only to waste time fixing encoding. Your time is better spent developing features and fixing bugs!
-
+---
 ## Spelling
 
 Comments and code must be written using [Canadian English](https://en.wikipedia.org/wiki/Canadian_English), favouring the British side of spelling.
@@ -21,7 +21,7 @@ Comments and code must be written using [Canadian English](https://en.wikipedia.
 
 * Use _travelling_ instead of _traveling_.
 * Use _grey_ instead of _gray_.
-
+---
 ## General Formatting
 
 Variables, functions and enumerator definitions are to be `camelCase`. All other identifiers are to be formatted in `PascalCase`.
