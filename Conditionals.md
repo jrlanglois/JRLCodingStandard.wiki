@@ -63,6 +63,9 @@ else
     logMessage ("Something failed.");
 ```
 
+### Caveat
+The C++ standard allows the temporarily created pointer to be accessible in the `else if` and `else`, so be diligent!
+
 ## Single Whitespace Line Rules
 
 If a condition is computed before an `if` and is comprised of a single line of code, butt the code up against the conditional.
