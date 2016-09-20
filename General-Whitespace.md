@@ -40,6 +40,8 @@ I am not a real fan of such a limit, but I do prefer keeping code within a half-
 
 If a group of lines are too long, it may indicate a higher-order breakdown; by splitting the code into multiple lines,   multiple functions, etc...
 
+---
+
 ## Braces
 
 [Allman style](https://en.wikipedia.org/wiki/Indent_style#Allman_style), where curly brackets are on a separate line.
