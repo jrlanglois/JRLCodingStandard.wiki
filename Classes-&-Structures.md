@@ -2,6 +2,12 @@
 
 Design your objects to be as [simple and straightforward](https://en.wikipedia.org/wiki/KISS_principle) as possible, and [achieve one single goal as best as possible](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)).
 
+If your your non-computer-savvy friend can't make sense of your code, [give this article a read](http://stackoverflow.com/questions/550861/improving-code-readability).
+
+And please, [document](https://github.com/jrlanglois/TheJRLCodingStandard/wiki/Documentation) all of your `class`' and `struct`'s public methods!
+
+---
+
 ## Declarations
 
 Class/structure declarations are done on one line, with the body starting on the next line.
