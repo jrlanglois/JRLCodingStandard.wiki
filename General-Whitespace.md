@@ -9,6 +9,8 @@ Disable this feature in your editor.
 
 Aim to have all of the precious text you spend your valuable time on looking the exact same, no matter where you bring it.
 
+---
+
 ## Tabs vs Spaces
 
 It's simple: **no tabs**. Instead, use 4 spaces.
@@ -16,6 +18,8 @@ It's simple: **no tabs**. Instead, use 4 spaces.
 ### Reasoning 
 
 To allow for my particular formatting and placement styles, and enforcing consistency across all text editors and IDEs.
+
+---
 
 ## Newline/Line Ending
 
@@ -27,6 +31,8 @@ Configure all of your systems to use CRLF, only. This is to be absolutely sure y
 * [Visual Studio](http://stackoverflow.com/questions/3802406/configure-visual-studio-with-unix-end-of-lines)
 * [Eclipse](http://stackoverflow.com/questions/5003830/automatic-eol-conversion-in-eclipse)
 * [NetBeans](http://plugins.netbeans.org/plugin/46829/change-line-endings-on-save)
+
+---
 
 ## Braces
 
