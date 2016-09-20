@@ -19,7 +19,14 @@ To allow for my particular formatting and placement styles, and enforcing consis
 
 ## Newline/Line Ending
 
-Configure all of your systems to use CRLF, only. This is to be absolutely sure your code will compile on Windows compilers.  All *nix IDEs are compatible with it, and [git has some settings to help cope with it](https://github.com/jrlanglois/TheJRLCodingStandard/wiki/General-Whitespace/_edit).
+Configure all of your systems to use CRLF, only. This is to be absolutely sure your code will compile on Windows compilers. Most (if not all) *nix IDEs are compatible with it, and [git has some settings to help cope with it](https://github.com/jrlanglois/TheJRLCodingStandard/wiki/General-Whitespace/_edit).
+
+### Changing Line Endings in Popular IDEs
+
+* [Xcode](http://help.apple.com/xcode/mac/8.0/#/dev8669bf801)
+* [Visual Studio](http://stackoverflow.com/questions/3802406/configure-visual-studio-with-unix-end-of-lines)
+* [Eclipse](http://stackoverflow.com/questions/5003830/automatic-eol-conversion-in-eclipse)
+* [NetBeans](http://plugins.netbeans.org/plugin/46829/change-line-endings-on-save)
 
 ## Braces
 
