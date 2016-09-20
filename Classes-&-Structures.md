@@ -38,9 +38,9 @@ class Foo : public Bar,
 
 Always disallow copyability, unless the design expects it.
 
-If the design is not going to account for copyability or is going to disallow it, place the [`copy constructor`](http://en.cppreference.com/w/cpp/language/copy_constructor) and [`operator=`](http://en.cppreference.com/w/cpp/language/copy_assignment) (and [`move`](http://en.cppreference.com/w/cpp/utility/move) editions where applicable) at the bottom most part of the `private` section of a `class` or `struct`. Be sure to not fill in these methods - not even for private uses (that would be a confusing design)! 
+If the design is not going to account for copyability or is going to disallow it, place the [`copy constructor`](http://en.cppreference.com/w/cpp/language/copy_constructor) and [`operator=`](http://en.cppreference.com/w/cpp/language/copy_assignment) (and [`move`](http://en.cppreference.com/w/cpp/utility/move) [editions](http://en.cppreference.com/w/cpp/language/move_constructor) where applicable) at the bottom most part of the `private` section of a `class` or `struct`. Be sure to not fill in these methods - not even for private uses (that would be a confusing design)! 
 
-If it is an expected behaviour, then manually fill in all of the copying methods: [`copy constructor`](http://en.cppreference.com/w/cpp/language/copy_constructor) and [`operator=`](http://en.cppreference.com/w/cpp/language/copy_assignment) (and [`move`](http://en.cppreference.com/w/cpp/utility/move) editions where applicable).
+If it is an expected behaviour, then manually fill in all of the copying methods: [`copy constructor`](http://en.cppreference.com/w/cpp/language/copy_constructor) and [`operator=`](http://en.cppreference.com/w/cpp/language/copy_assignment) (and [`move`](http://en.cppreference.com/w/cpp/utility/move) [editions](http://en.cppreference.com/w/cpp/language/move_constructor) where applicable).
 
 Some 3rd party libraries have macros to help with this pattern:
 * [JUCE](https://www.juce.com/): [`JUCE_DECLARE_NON_COPYABLE`](https://github.com/julianstorer/JUCE/blob/master/modules/juce_core/system/juce_PlatformDefs.h#L197-L223)
