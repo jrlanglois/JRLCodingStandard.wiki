@@ -90,7 +90,7 @@ private:
 
 ### Warning
 
-Whatever you do, don't hurt your designs by creating a base-class to designate copyability or cloneability! Ask yourself what it means to be copyable, and design high-level classes to generate non-copyable objects for consumers of your code.
+Whatever you do, don't hurt your designs by creating a base-class to designate copyability or cloneability! Ask yourself what it means to be copyable, and design high-level classes to generate non-copyable objects for consumers of your code. Let your objects be as [simple and straightforward](https://en.wikipedia.org/wiki/KISS_principle) as possible, and [achieve only one single goal as best as possible](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)).
 
 Good example:
 * Use the [Factory Pattern](https://en.wikipedia.org/wiki/Factory_method_pattern)
