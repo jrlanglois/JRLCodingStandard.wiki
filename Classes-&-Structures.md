@@ -36,7 +36,11 @@ class Foo : public Bar,
 
 ## Copyability
 
-Always disallow copyability, unless the design expects it. If it is an expected behaviour, then manually fill in all of the copying methods: copy constructor and `operator=`, and `move` editions if possible.
+Always disallow copyability, unless the design expects it.
+
+If the design is not going to account for copyability or is going to disallow it, place the copy constructor and `operator=` (and `move` editions where applicable) at the bottom most part of the `private` section of a `class` or `struct`. Be sure to not fill in these methods - not even for private uses (that would be a confusing design)! 
+
+If it is an expected behaviour, then manually fill in all of the copying methods: copy constructor and `operator=` (and `move` editions where applicable).
 
 Some 3rd party libraries have macros to help with this pattern:
 * [JUCE](https://www.juce.com/): [`JUCE_DECLARE_NON_COPYABLE`](https://github.com/julianstorer/JUCE/blob/master/modules/juce_core/system/juce_PlatformDefs.h#L197-L223)
