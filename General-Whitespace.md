@@ -34,6 +34,12 @@ Configure all of your systems to use CRLF, only. This is to be absolutely sure y
 
 ---
 
+## Column Limitation
+
+I am not a real fan of such a limit, but I do prefer keeping code within a half-window's space in an HD resolution view (as I typically have two code files open side-by-side).
+
+If a group of lines are too long, it may indicate a higher-order breakdown; by splitting the code into multiple lines,   multiple functions, etc...
+
 ## Braces
 
 [Allman style](https://en.wikipedia.org/wiki/Indent_style#Allman_style), where curly brackets are on a separate line.
@@ -52,11 +58,7 @@ int foo()
 }
 ```
 
-## Column Limitation
-
-I am not a real fan of such a limit, but I do prefer keeping code within a half-window's space in an HD resolution view (as I typically have two code files open side-by-side).
-
-If a group of lines are too long, it may indicate a higher-order breakdown; by splitting the code into multiple lines,   multiple functions, etc...
+---
 
 ## Parentheses
 
