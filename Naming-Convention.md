@@ -14,6 +14,7 @@ Take this [JUCE code](https://github.com/julianstorer/JUCE/blob/master/modules/j
 inline float degreesToRadians (float degrees) noexcept     { return degrees * (float_Pi / 180.0f); }
 ```
 
+Lets Hungarian Notation-ise (?) it:
 ```
 /** Converts an angle in degrees to radians. */
 inline float degreesToRadians (float fDegrees) noexcept    { return fDegrees * (g_fPi / 180.0f); }
