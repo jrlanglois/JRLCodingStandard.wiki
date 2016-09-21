@@ -1,6 +1,6 @@
 ## No Hungarian Notation
 
-Do yourself a favour and forget about Hungarian notation. Stop using it.
+Do yourself a favour and forget about Hungarian notation. Forget it even existed and stop using it.
 
 Countless hours have been wasted during pull request reviews uselessly "fixing" variable names to suit a team's employed flavour of the notation.
 
