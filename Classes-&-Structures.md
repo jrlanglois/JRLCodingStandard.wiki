@@ -78,7 +78,9 @@ public:
 
     int bar;
 };
+```
 
+```
 class NotCopyable
 {
 public:
@@ -90,8 +92,6 @@ public:
 private:
     int bar;
 
-    //Note the placing of these functions in the private section of your class,
-    //without bodies!
     NotCopyable (const NotCopyable& other);
     NotCopyable& operator= (const NotCopyable& other);
 };
