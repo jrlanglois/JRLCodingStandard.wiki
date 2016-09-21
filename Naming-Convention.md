@@ -20,4 +20,4 @@ Lets Hungarian Notation-ise (?) it:
 inline float degreesToRadians (float fDegrees) noexcept    { return fDegrees * (g_fPi / 180.0f); }
 ```
 
-No only is it blatantly obvious that `degrees` is a `float` by looking just a bit to the left (though it is too much for some!), `float_Pi` isn't hard to understand!
+No only is it blatantly obvious that `degrees` is a `float` by looking just a bit to the left (though it is too much for some!), `float_Pi` is equally easy to understand!
