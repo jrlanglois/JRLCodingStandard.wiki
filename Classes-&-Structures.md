@@ -80,7 +80,7 @@ public:
 };
 ```
 
-```
+```c++
 class NotCopyable
 {
 public:
