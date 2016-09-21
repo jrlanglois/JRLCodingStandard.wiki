@@ -105,7 +105,7 @@ Some 3rd party libraries have macros to help with this pattern:
 
 ### Warning
 
-Whatever you do, don't hurt your designs by creating a base-class to designate copyability or cloneability! Ask yourself what it means to be copyable, and design high-level classes to generate non-copyable objects for consumers of your code.
+Whatever you do, don't hurt your designs by creating a base-class to designate copyability or cloneability! Ask yourself what it means to make your object copyable, and design high-level classes to generate non-copyable objects.
 
 Good example:
 * Use the [Factory Pattern](https://en.wikipedia.org/wiki/Factory_method_pattern)
