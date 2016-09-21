@@ -9,15 +9,15 @@ Focus on the meaning and context behind names; allow the name to describe the pu
 ---
 
 Take this [JUCE code](https://github.com/julianstorer/JUCE/blob/master/modules/juce_core/maths/juce_MathsFunctions.h#L358-L368) for example:
-```
+```c++
 /** Converts an angle in degrees to radians. */
 inline float degreesToRadians (float degrees) noexcept     { return degrees * (float_Pi / 180.0f); }
 ```
 
 Lets Hungarian Notation-ise (?) it:
-```
+```c++
 /** Converts an angle in degrees to radians. */
 inline float degreesToRadians (float fDegrees) noexcept    { return fDegrees * (g_fPi / 180.0f); }
 ```
 
-No only is it blatantly obvious that `degrees` is a float by looking just a bit to the left (though it is too much for some!), `float_Pi` isn't hard to understand!
+No only is it blatantly obvious that `degrees` is a `float` by looking just a bit to the left (though it is too much for some!), `float_Pi` isn't hard to understand!
