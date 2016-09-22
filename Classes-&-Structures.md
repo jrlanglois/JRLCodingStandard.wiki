@@ -26,6 +26,8 @@ class Thing : public Type
 };
 ```
 
+---
+
 ## Inherited Class Formatting
 
 * Format your classes' and structures' inherited objects in one column.
@@ -45,6 +47,8 @@ class Foo : public Bar,
 {
 };
 ```
+
+---
 
 ## Copyability
 
