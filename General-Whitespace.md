@@ -38,7 +38,7 @@ Configure all of your systems to use CRLF, only. This is to be absolutely sure y
 
 I am not a real fan of such a limit, but I do prefer keeping code within a half-window's space in an HD resolution view (as I typically have two code files open side-by-side).
 
-If a group of lines are too long, it may indicate a higher-order breakdown; by splitting the code into multiple lines, multiple functions, etc...
+If a group of lines are too long, it may indicate a higher-order breakdown; splitting the code into multiple lines, multiple functions, etc...
 
 ---
 
