@@ -90,9 +90,11 @@ void foo()
 
 If you want to highlight a group or if the line is too long, break multiple parameters up into a coherent set thereof.
 
+Also, always line up the parameter on the next line with the previous line's type.
+
 ```c++
-void foo(int firstX, int firstY,
-         int secondX, int secondY)
+void foo (int firstX, int firstY,
+          int secondX, int secondY)
 {
     //Do stuff with these parameters
 }
