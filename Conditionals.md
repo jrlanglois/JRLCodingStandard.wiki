@@ -18,7 +18,7 @@ else
     logSomething();
 }
 
-//...NOT this:
+//...Not this:
 if (foo == "okay")
 {
     doSomething();
