@@ -90,7 +90,7 @@ void foo()
 }
 ```
 
-If you want to highlight a group or if the line is too long, break multiple parameters up into a coherent set thereof.
+If you want to distinguish a group of parameters, or if the line is too long, break multiple parameters up into a coherent set thereof.
 
 Also, always line up the first parameter on the next line with the previous line's type.
 
