@@ -98,4 +98,10 @@ void foo (int firstX, int firstY,
 {
     //Do stuff with these parameters
 }
+
+void bar (int firstX, int firstY,
+          int secondX, int secondY)
+{
+    //Do stuff with these parameters
+}
 ```
