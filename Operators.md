@@ -52,7 +52,7 @@ for (int i = 0; i < 100; ++i)
 
 ## Not-Operator Rules
 
-Always insert a space after the [NOT](http://en.cppreference.com/w/cpp/language/operator_logical) operator (i.e.: `operator!()`)
+Always insert a space after the [NOT](http://en.cppreference.com/w/cpp/language/operator_logical) operator, but never before.
 ```c++
 if (! someCondition)
 {
