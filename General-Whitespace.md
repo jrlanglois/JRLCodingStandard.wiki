@@ -101,8 +101,9 @@ void foo (int firstX, int firstY,
     //Do stuff with these parameters
 }
 
-void bar (int firstX, int firstY,
-          int secondX, int secondY)
+void bar (ComplexType& a,
+          OtherType& b,
+          Something& c)
 {
     //Do stuff with these parameters
 }
