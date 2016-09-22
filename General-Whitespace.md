@@ -75,3 +75,25 @@ void foo (int a, int b)
 {
 }
 ```
+
+---
+
+## Functions and Methods
+
+Insert a single space after the return type.
+
+```c++
+void foo()
+{
+}
+```
+
+If you want to highlight a group or if the line is too long, break multiple parameters up into a coherent set thereof.
+
+```c++
+void foo(int firstX, int firstY,
+         int secondX, int secondY)
+{
+    //Do stuff with these parameters
+}
+```
