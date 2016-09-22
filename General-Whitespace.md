@@ -118,7 +118,7 @@ Never insert a space before or after a template declaration's chevrons.
 template<typename Type>
 void foo (Type a)
 {
-    //Do stuff with `a`
+    //Achieve something grand with 'a'
 }
 ```
 
