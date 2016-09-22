@@ -64,7 +64,8 @@ int foo()
 
 ## Parentheses
 
-Insert a single space before an open parenthesis, unless the pair of parentheses are empty.
+Insert a single space before an open parenthesis, unless the pair of parentheses are empty. Note that empty parentheses are not to have a space within them, nor after.
+
 ```c++
 void foo()
 {
