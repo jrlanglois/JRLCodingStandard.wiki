@@ -4,7 +4,7 @@ Design your objects to be as [simple and straightforward](https://en.wikipedia.o
 
 If your non-computer-savvy friend can't make sense of your code, [give this article a read](http://stackoverflow.com/questions/550861/improving-code-readability).
 
-And please, [document](https://github.com/jrlanglois/TheJRLCodingStandard/wiki/Documentation) all of your complex functions, and `class`' and `struct`'s public, protected (and maybe even private) methods! Jumping into a well documented library is helpful and appreciated, especially when the flow isn't obvious!
+And please, [document](https://github.com/jrlanglois/TheJRLCodingStandard/wiki/Documentation) all of your complex functions, and `class`' and `struct`'s `public`, `protected` (and maybe even `private`) methods! Jumping into a well documented library is helpful and appreciated, especially when the flow isn't obvious!
 
 At the same time, even without documentation, your code should be relatively [self-documenting](https://en.wikipedia.org/wiki/Self-documenting_code).
 
