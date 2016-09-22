@@ -92,7 +92,7 @@ void foo()
 
 If you want to distinguish a group of parameters, or if the line is too long, break multiple parameters up into a coherent set thereof.
 
-Also, always line up the first parameter on the next line with the previous line's type.
+Also, always line up the first parameter's type on the next line with the previous line's first type.
 
 ```c++
 void foo (int firstX, int firstY,
