@@ -105,3 +105,18 @@ void bar (int firstX, int firstY,
     //Do stuff with these parameters
 }
 ```
+
+---
+
+Place templates on the line _before_ a function, method, `class` or `struct` declaration.
+
+The function and method parameter rules apply the same.
+
+```c++
+template<typename Type, typename OtherType>
+void foo (Type a, OtherType otherA,
+          Type b, OtherType otherB)
+{
+    //Do stuff with these parameters
+}
+```
