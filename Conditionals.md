@@ -41,7 +41,7 @@ else
     logSomething();
 ```
 
-That is, unless you're denoting a consistent pattern.
+That is, unless you're denoting a consistent and simple pattern.
 
 ```C++
 if (foo == "abc")          return 0;
