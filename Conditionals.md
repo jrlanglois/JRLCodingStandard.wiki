@@ -77,7 +77,7 @@ if (test)
 }
 ```
 
-If a condition is computed before an `if` and is comprised of multiple lines of code, insert a space before the conditional.
+If a condition is computed before an `if` and is comprised of multiple lines of code, insert a single line of space before the conditional.
 ```c++
 const bool foo = somethingHappened() && somethingElseHappened();
 const bool bar = otherStuffHappened() && weNeededMoreChecks();
