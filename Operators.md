@@ -13,7 +13,7 @@ void foo (const Bar& bar);
 
 ## General Operator Rules
 
-Put spaces before and after free-standing operators.
+Put a single space before and after free-standing operators.
 ```c++
 int a = 1, int b = 2;
 const int c = a + b;
