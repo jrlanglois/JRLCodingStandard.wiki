@@ -5,7 +5,7 @@ Most compilers are smart enough to catch improper or unexpected assignments in c
 That being said - write in a more English-like structure.
 
 ```
-This makes no sense. Read it aloud: "If zero is the same as 'x', do something."
+Read it aloud: "If zero is the same as 'x', do something."
 if (0 == x)
     //[...]
 ```
