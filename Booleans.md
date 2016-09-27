@@ -8,11 +8,15 @@ That being said - write in a more English-like structure.
 This is ugly:
 if (0 == x)
     //[...]
+```
 
+```
 Do this:
 if (x == 0)
     //[...]
+```
 
+```
 This will definitely throws warnings:
 if (x = 0)
     //[...]
