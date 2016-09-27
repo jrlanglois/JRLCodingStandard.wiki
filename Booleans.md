@@ -17,7 +17,7 @@ if (x == 0)
 ```
 
 ```
-This will definitely throws warnings:
+This will definitely throw warnings:
 if (x = 0)
     //[...]
 ```
