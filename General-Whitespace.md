@@ -4,9 +4,9 @@ Disable this feature in your editor.
 
 ### Reasoning
 
-* Predictable text positioning.
-  * You're throwing out consistent formatting when using word wrapping.
-  * Avoid the animating distraction.
+* Aim for predictable text positioning.
+  * Formatting is inconsistent when using word wrapping.
+  * Avoid the distracting animation.
 * You make it difficult for others to read your code if they do not use that feature.
 
 Aim to have all of the precious text you spend your valuable time on looking the exact same, no matter where you bring it.
