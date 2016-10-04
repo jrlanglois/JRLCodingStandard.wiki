@@ -16,6 +16,8 @@ Though your code should be relatively [self-documenting](https://en.wikipedia.or
 
 Class/structure declarations are done on one line, with the body starting on the next line.
 
+Only use one space after the `class` and `struct` specifier.
+
 ```c++
 struct ComposedObject
 {
@@ -36,7 +38,6 @@ class Thing : public Type
 * Sort the inherited objects from broadest to tightest scope.
 * Sort the scope alphabetically.
 * Always respecify the scope.
-* Only use one space after the `class` and `struct` specifier.
 * Only use one space before and after the colon (`:`) which is separating the class declaration and the base-list.
 * Always place the comma _after_ the `class`/`struct` name, _against_ the name.
   * This is to keep the code along the lines of regular English grammar.
