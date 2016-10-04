@@ -48,7 +48,7 @@ For example, do this to automatically make use of `@brief` and `@details`:
 void foo();
 ```
 
-Do not specify the following commands, unless there's something legal telling you otherwise:
+Do not specify the following commands, unless there's something legal telling you otherwise (use your best judgement!):
 * `@author`
 * `@version`
 * `@date`
