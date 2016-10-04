@@ -15,6 +15,7 @@ Use two asterisks to delineate the beginning of a class, function, method or var
 * Otherwise, if the comment spans multiple lines, the closing `*/` must be on its _own_ line.
 * Use simple newlines for separator lines.
   * Do not use a symbol to represent the beginning of a new line!
+* Use the `@` symbol for commands.
 
 ```c++
 /** Does stuff and things.
@@ -30,9 +31,6 @@ void foo();
 */
 static const double pi = 3.141592654;
 ```
-
-Use the `@` symbol for commands.
-
 ```c++
 /** @see https://www.google.ca */
 void foo();
