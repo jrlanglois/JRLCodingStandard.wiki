@@ -12,6 +12,8 @@ Use two asterisks to delineate the beginning of a class, function, method or var
 * This summary must be written in normal sentence case, and end with a period.
 * The summary must be written on the same line as the `/**`.
 * The closing `*/` must be on its _own_ line.
+* Use simple newlines for separator lines.
+  * Do not use a symbol to represent the beginning of a new line!
 
 ```c++
 /** Does stuff and things.
