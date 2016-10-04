@@ -17,7 +17,7 @@ if (0 == x)
 ```
 
 ```C++
-//This will definitely throw warnings:
+//This will definitely throw warnings if you're using a modern compiler:
 if (x = 0)
     //[...]
 ```
