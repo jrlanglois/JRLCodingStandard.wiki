@@ -12,7 +12,7 @@ Use two asterisks to delineate the beginning of a class, function, method or var
 * This summary must be written in normal sentence case, and end with a period.
 * The summary must be written on the same line as the `/**`.
 * If the comment is easy to read on one line, put it on one line!
-* Otherwise, if the comment spans multiple lines, The closing `*/` must be on its _own_ line.
+* Otherwise, if the comment spans multiple lines, the closing `*/` must be on its _own_ line.
 * Use simple newlines for separator lines.
   * Do not use a symbol to represent the beginning of a new line!
 
