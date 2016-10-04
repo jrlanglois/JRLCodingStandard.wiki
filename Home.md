@@ -14,3 +14,4 @@ On your first read of the coding standard, I suggest getting the overall feel of
 
 1. [General Whitespace](https://github.com/jrlanglois/TheJRLCodingStandard/wiki/General-Whitespace)
 2. [Language](https://github.com/jrlanglois/TheJRLCodingStandard/wiki/Language)
+2. [Documentation](https://github.com/jrlanglois/TheJRLCodingStandard/wiki/Documentation)
