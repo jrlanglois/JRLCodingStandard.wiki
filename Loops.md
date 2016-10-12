@@ -1,10 +1,14 @@
 # Iteration
 
 Always follow this convention for forward iteration:
-`for (int i = 0; i < list.size(); ++i)`
+```c++
+for (int i = 0; i < list.size(); ++i)
+```
 
 Always follow this convention for reverse iteration:
-`for (int i = list.size(); --i >= 0;)`
+```c++
+for (int i = list.size(); --i >= 0;)
+```
 
 # Purposeful Infinite Loops
 
