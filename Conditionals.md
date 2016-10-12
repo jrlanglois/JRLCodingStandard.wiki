@@ -88,7 +88,7 @@ if (foo && bar)
 }
 ```
 
-# Use Early Returns Where Possible
+## Use Early Returns Where Possible
 
 ```c++
 MyEnum ConvertStringToMyEnum (const std::string& source)
