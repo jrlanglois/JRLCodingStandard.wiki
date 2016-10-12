@@ -87,3 +87,32 @@ if (foo && bar)
     //Do something important.
 }
 ```
+
+# Use Early Returns Where Possible
+
+```c++
+MyEnum ConvertStringToMyEnum (const std::string& source)
+{
+    if (source == "foo")
+        return MyEnum::componentA;
+    else if (source == "bar")
+        return MyEnum::componentB;
+
+    return MyEnum::defaultImportantValue;
+}
+
+std::string ConvertMyEnumToString (MyEnum value)
+{
+    switch (value)
+    {
+        case MyEnum::componentA: return "foo";
+        case MyEnum::componentB: return "bar";
+        case MyEnum::componentC: return "okay";
+
+        default:
+        break;
+    };
+
+    return std::string();
+}
+```
