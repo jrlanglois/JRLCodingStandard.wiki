@@ -63,3 +63,13 @@ if (! someCondition)
     //Do something important.
 }
 ```
+
+## Custom Operators
+
+When defining custom operators, the symbol must be attached to the keyword `operator`, followed by a space before the opening parenthesis.
+
+Example:
+```c++
+//As a method of a class or struct:
+bool operator== (const Type& other) const;
+```
