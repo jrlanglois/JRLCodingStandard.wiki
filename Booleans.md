@@ -11,7 +11,7 @@ if (x == 0)
 ```
 
 ```C++
-//Don't do this. Read it aloud: "If zero is the same as 'x', do something."
+//Don't do this. Read it out loud: "If zero is the same as 'x', do something."
 if (0 == x)
     //[...]
 ```
