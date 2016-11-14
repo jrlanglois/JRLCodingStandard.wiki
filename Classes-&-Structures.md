@@ -88,10 +88,10 @@ public:
 ```
 
 ```c++
-class NotCopyable
+class IAmNotCopyable
 {
 public:
-    NotCopyable() :
+    IAmNotCopyable() :
         bar (0)
     {
     }
@@ -99,8 +99,8 @@ public:
 private:
     int bar;
 
-    NotCopyable (const NotCopyable& other);
-    NotCopyable& operator= (const NotCopyable& other);
+    IAmNotCopyable (const IAmNotCopyable& other);
+    IAmNotCopyable& operator= (const IAmNotCopyable& other);
 };
 ```
 
