@@ -10,7 +10,7 @@ Always follow this convention for reverse iteration:
 for (int i = list.size(); --i >= 0;)
 ```
 
-# Purposeful Infinite Loops
+# Intentional Infinite Loops
 
 Always use the `for (;;)` convention when creating infinite loops. This is to avoid a warning about using `while (true)` or `do {} while (true)` on some compilers.
 
