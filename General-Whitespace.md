@@ -6,7 +6,7 @@ Disable this feature in your editor.
 
 * Aim for predictable text positioning.
   * Formatting is inconsistent when using word wrapping.
-  * Avoid the distracting animation.
+  * Line breaking is distracting.
 * You make it difficult for others to read your code if they do not use that feature.
 
 Aim to have all of the precious text you spend your valuable time on looking the exact same, no matter where you bring it.
