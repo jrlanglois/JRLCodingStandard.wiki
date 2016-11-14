@@ -53,6 +53,30 @@ class Foo : public Bar,
 
 ---
 
+## Class/Struct Layout Rules
+
+### Layout
+
+* Always specify at least one scope modifier.
+* Order the scope modifiers by most open, down to the most closed.
+* Only specify scope modifiers once - never respecify `class`/`struct` scope.
+* If there are custom constructors, either:
+ * Specify the default constructor.
+ * Hide the default constructor in the `private` section of the `class`/`struct`.
+* For every scope:
+ * Always specify constructors first, in this order:
+   * Default constructor first.
+   * Custom constructors next.
+   * Copy-constructor afterwards.
+   * Move-constructor (if applicable) last.
+ * Always specify custom operator after constructors.
+ * Always specify custom methods
+
+### Scope Modifiers
+
+
+---
+
 ## Copyability
 
 Always disallow copyability, unless the design expects it.
