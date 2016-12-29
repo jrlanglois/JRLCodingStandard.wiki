@@ -91,9 +91,10 @@ foo (1, 2);
 When writing a function or method:
 * Write the name on the same line as the return type.
 * Insert only one single space after the return type.
+* Insert only one single space after an explicit calling convention specifier.
 
 ```c++
-void foo()
+void __stdcall foo()
 {
 }
 ```
