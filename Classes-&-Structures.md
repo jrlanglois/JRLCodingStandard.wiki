@@ -58,6 +58,7 @@ class Foo : public Bar,
 ### Layout
 
 * Always specify at least one scope modifier.
+ * But never respecify the same scope modifier.
 * Order the scope modifiers by most open, down to the most closed.
 * Only specify scope modifiers once - never respecify `class`/`struct` scope.
 * If there are custom constructors, either:
@@ -71,9 +72,6 @@ class Foo : public Bar,
    * Move-constructor (if applicable) last.
  * Always specify custom operator after constructors.
  * Always specify custom methods
-
-### Scope Modifiers
-
 
 ---
 
