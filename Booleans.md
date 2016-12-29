@@ -49,10 +49,10 @@ public:
 
     bool isRunning() const { return running; }
 
-    bool hasCompletedAllActions() const { return completedFirstAction && completedSecondAction; }
+    bool hasCompletedAllActions() const { return hasCompletedFirstAction && hasCompletedSecondAction; }
 
 private:
     bool running;
-    bool completedFirstAction, completedSecondAction;
+    bool hasCompletedFirstAction, hasCompletedSecondAction;
 };
 ```
