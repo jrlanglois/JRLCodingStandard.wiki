@@ -28,11 +28,11 @@ Comments and code must be written using [Canadian English](https://en.wikipedia.
 
 ## General Wording Rules
 
-Nothing I hate more than reading code that has the tone of a crappy 80s computer, where the coder tried to jam as much functionality without naming anything worth a damn.
+Nothing I hate more than reading code that has the tone of a crappy 80s computer, where the coder tried to jam as much functionality without naming anything worth a damn. This is still a prevalent way of thinking still today; by mathematicians who fancy software development, but especially by people who lack the ability to empathise with readers.
 
-Do yourself and your readers a favour by writing code that is understandable, legible, and without abbreviations.
+Write code that is understandable, legible, and without abbreviations - not just by you, but by others too.
 
-Go the whole way to make any names descriptive and effortless to digest, and definitely use comments!
+Go the whole way to make names descriptive and effortless to digest, and definitely use comments if you think it will help!
 
 ---
 
