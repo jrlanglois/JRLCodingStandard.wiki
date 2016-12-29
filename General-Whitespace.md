@@ -84,7 +84,9 @@ void foo (int a, int b)
 
 ## Functions and Methods
 
-Insert a single space after the return type.
+When writing a function or method:
+* Write the name on the same line as the return type.
+* Insert only one single space after the return type.
 
 ```c++
 void foo()
