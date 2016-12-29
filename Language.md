@@ -26,6 +26,16 @@ Comments and code must be written using [Canadian English](https://en.wikipedia.
 
 ---
 
+## General Wording Rules
+
+Nothing I hate more than reading code that has the tone of a crappy 80s computer, where the coder tried to jam as much functionality without naming anything worth a damn.
+
+Do yourself and your readers a favour by writing code that is understandable, legible, and without abbreviations.
+
+Go the whole way to make any names descriptive and effortless to digest, and definitely use comments!
+
+---
+
 ## General Formatting
 
 Variables, functions and enumerator definitions are to be `camelCase`. All other identifiers are to be formatted in `PascalCase`.
