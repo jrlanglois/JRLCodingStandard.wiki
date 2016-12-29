@@ -57,7 +57,7 @@ class Foo : public Bar,
 
 ### Layout
 
-* Always specify at least one scope modifier.
+* Unless there is only a need for the default scope which all variables and methods fall under, always specify the scope modifier.
  * But never respecify the same scope modifier.
 * Order the scope modifiers by most open, down to the most closed.
 * Only specify scope modifiers once - never respecify `class`/`struct` scope.
