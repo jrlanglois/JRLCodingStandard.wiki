@@ -85,7 +85,7 @@ If the design is not going to account for copyability or is going to disallow it
 
 If copyability is an expected behaviour, then manually fill in _all_ of the copying methods: [`copy constructor`](http://en.cppreference.com/w/cpp/language/copy_constructor) and [`operator=`](http://en.cppreference.com/w/cpp/language/copy_assignment) (and [`move`](http://en.cppreference.com/w/cpp/utility/move) [editions](http://en.cppreference.com/w/cpp/language/move_constructor) where applicable). Doing all of them guarantees consistent logic, avoiding default generated _assumed-to-be-fine-code-but-isn't_ from a potentially poor compiler. It's a bit more effort on your end, but at least you're ready to fix it - and static analysers are available to help prevent mistakes!
 
-For more information, see the [Rule of three/Rule of five](https://en.wikipedia.org/wiki/Rule_of_three_(C%2B%2B_programming))
+For more information, see the [Rule of three/Rule of five](https://en.wikipedia.org/wiki/Rule_of_three_(C%2B%2B_programming)).
 
 ```c++
 class IAmCopyable
