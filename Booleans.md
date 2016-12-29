@@ -1,6 +1,6 @@
 ## No Yoda Conditions
 
-Most compilers are smart enough to catch improper or unexpected assignments in conditions. Static analysers should be even better at it.
+One of my many pet-peeves. Most compilers are smart enough to catch improper or unexpected assignments in conditions, and static analysers (which you better be running regularly!) should be even better at finding such problems!
 
 That being said - write in a more English-like structure.
 
