@@ -33,3 +33,26 @@ public:
     bool wasDoingSomethingImportant() const;
 };
 ```
+
+Boolean variables are to favour the same rules above, but in the event of a clashing name the variable must simply be a verb.
+
+```C++
+class Foo
+{
+public:
+    Foo() :
+        running (false),
+        completedFirstAction (false),
+        completedSecondAction (false)
+    {
+    }
+
+    bool isRunning() const { return running; }
+
+    bool hasCompletedAllActions() const { return completedFirstAction && completedSecondAction; }
+
+private:
+    bool running;
+    bool completedFirstAction, completedSecondAction;
+};
+```
