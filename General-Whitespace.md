@@ -78,6 +78,10 @@ void foo()
 void foo (int a, int b)
 {
 }
+
+//Perform foo:
+foo();
+foo (1, 2);
 ```
 
 ---
