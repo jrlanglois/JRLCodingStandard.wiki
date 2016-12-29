@@ -22,7 +22,7 @@ if (x = 0)
     //[...]
 ```
 
-## Boolean Variable Naming Convention
+## Naming Conventions
 
 Function names for `bool` are to start with a third-person indicative of the word `be`:
 ```C++
