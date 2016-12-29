@@ -2,7 +2,7 @@
 
 Design your objects to be as [simple and straightforward](https://en.wikipedia.org/wiki/KISS_principle) as possible, and [achieve one single goal as best as possible](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)).
 
-If your non-computer-savvy friend can't make sense of your high-level code, give these articles a read:
+If your beginner software developer friend can't make sense of your high-level code, give these articles a read:
 * http://stackoverflow.com/questions/550861/improving-code-readability
 * https://blog.codinghorror.com/code-smells/
 * http://mikamantyla.eu/BadCodeSmellsTaxonomy.html
