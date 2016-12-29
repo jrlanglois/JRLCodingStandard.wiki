@@ -21,3 +21,15 @@ if (0 == x)
 if (x = 0)
     //[...]
 ```
+
+## Boolean Variable Naming Convention
+
+Function names for `bool` are to start with a third-person indicative of the word `be`:
+```C++
+class Foo
+{
+public:
+    bool isRunning() const;
+    bool wasDoingSomethingImportant() const;
+};
+```
