@@ -134,6 +134,8 @@ void bar (ComplexType& a,
 
 ## Templates
 
+To start, note that the function and method parameter rules apply the same to template parameters.
+
 Never insert a space before or after a template declaration's chevrons.
 ```c++
 template<typename Type>
@@ -145,8 +147,18 @@ void foo (Type a)
 
 Place templates on the line _before_ a function, method, `class` or `struct` declaration.
 
-The function and method parameter rules apply the same to template parameters
+The function and method parameter rules apply the same to template parameters.
 
+```c++
+template<typename Type, typename OtherType>
+void foo (Type a, OtherType otherA,
+          Type b, OtherType otherB)
+{
+    //Do stuff with these parameters
+}
+```
+
+Align templates on the line _before_ a function, method, `class` or `struct` declaration.
 ```c++
 template<typename Type, typename OtherType>
 void foo (Type a, OtherType otherA,
