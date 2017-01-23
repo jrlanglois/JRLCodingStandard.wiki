@@ -1,5 +1,8 @@
 # Iteration
 
+Rules:
+* Always use the index-driven iteration method, unless you have a simpler iteration mechanism.
+
 Always follow this convention for forward iteration:
 ```c++
 for (int i = 0; i < list.size(); ++i)
