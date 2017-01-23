@@ -58,7 +58,7 @@ Do not specify the following commands, unless there's something legal telling yo
 
 Only use these commands in your code:
 * `@internal`.
-  * Only when `overrid`ing a method.
+  * Only when `override`ing a method.
 * `@code` and `@endcode`.
   * To show examples.
 * `@param` to describe parameters.
