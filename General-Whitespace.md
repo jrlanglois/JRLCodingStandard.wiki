@@ -62,7 +62,7 @@ int foo()
 }
 ```
 
-This rule must apply the same to arrays when initialising them with a predetermined set of elements: the brace must be on its own line.
+This rule must apply the same to arrays when initialising them with a predetermined set of elements: braces must be on their own line.
 
 ```c++
 static const char* daysOfTheWeek[] =
