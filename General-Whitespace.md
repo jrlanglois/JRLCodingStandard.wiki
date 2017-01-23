@@ -147,8 +147,6 @@ void foo (Type a)
 
 Place templates on the line _before_ a function, method, `class` or `struct` declaration.
 
-The function and method parameter rules apply the same to template parameters.
-
 ```c++
 template<typename Type, typename OtherType>
 void foo (Type a, OtherType otherA,
