@@ -58,7 +58,7 @@ Always assign temporary pointers in the conditional to try and avoid possible `n
 
 ```C++
 if (ComplexClass* instance = getInstance())
-   instance->doSomethingImportant();
+    instance->doSomethingImportant();
 else
     logMessage ("Something failed.");
 ```
