@@ -46,7 +46,7 @@ If a group of lines are too long, it may indicate a higher-order breakdown; spli
 
 ## Braces
 
-[Allman style](https://en.wikipedia.org/wiki/Indent_style#Allman_style), where curly brackets are on a separate line.
+[Allman style](https://en.wikipedia.org/wiki/Indent_style#Allman_style), where curly braces are on a separate line.
 
 ```c++
 int foo()
@@ -60,6 +60,18 @@ int foo()
 
     return 0;
 }
+```
+
+This rule must apply the same to arrays when initialising them with a predetermined set of elements: the brace must be on its own line.
+
+```c++
+static const char* daysOfTheWeek[] =
+{
+    "Sunday",
+    "Monday",
+    "Tuesday"
+    //[...]
+};
 ```
 
 ---
