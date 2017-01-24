@@ -56,3 +56,11 @@ public:
     }
 };
 ```
+
+### Macros
+
+Macros are unique in that they should be all-caps.
+
+```c++
+#define USE_AN_IMPORTANT_FEATURE 1
+```
