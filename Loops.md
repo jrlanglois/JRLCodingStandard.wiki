@@ -40,7 +40,7 @@ int update()
 
 # Do/While Loops
 
-Always place `while` on the next line.
+Always place `while` on the next line, after the closing brace of the loop's body.
 ```c++
 do
 {
