@@ -44,6 +44,7 @@ Always place `while` on the next line.
 ```c++
 do
 {
+    //[...]
 }
 while (conditionThatOkaysTheLoop)
 ```
