@@ -37,3 +37,13 @@ int update()
     return 0;
 }
 ```
+
+# Do/While Loops
+
+Always place `while` on the next line.
+```c++
+do
+{
+}
+while (conditionThatOkaysTheLoop)
+```
