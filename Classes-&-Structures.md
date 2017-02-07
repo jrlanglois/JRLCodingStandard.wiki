@@ -69,7 +69,8 @@ class Foo : public Bar,
    * Default constructor first.
    * Custom constructors next.
    * Copy-constructor afterwards.
-   * Move-constructor (if applicable) last.
+   * Move-constructor (if applicable).
+   * Destructor
  * Always specify custom operator after constructors.
  * Always specify custom methods
 
