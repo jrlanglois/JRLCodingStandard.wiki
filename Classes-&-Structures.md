@@ -36,7 +36,7 @@ class Thing : public Type
 
 * Format your classes' and structures' inherited objects in one column.
 * Sort the inherited objects from broadest to tightest scope.
-* Sort the scope alphabetically.
+* Sort the classes in the scope alphabetically.
 * Always respecify the scope.
 * Only use one space before and after the colon (`:`) which is separating the class declaration and the base-list.
 * Always place the comma _after_ the `class`/`struct` name, _against_ the name.
