@@ -2,7 +2,7 @@ A place describing my personal coding standard in detail, with the intent of hig
 
 The coding standard is C/C++ biased, but is written in the hopes being generalised enough to apply to any C-influenced language.
 
-Because of the time wasted following and being confused by multiple standards, I've developed my own standard and apply it as consistently as possible to every language I use. With this standard, following similarities takes much less thought and allows me to produce more effective and efficient code.
+Because of the time wasted following and being confused by multiple standards, I've developed my own standard and apply it as consistently as possible to every language I use. With this standard, following similarities takes much less thought and allows me to produce more effectively and efficiently.
 
 ## Influences
 
