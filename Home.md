@@ -1,8 +1,6 @@
-A place describing my personal coding standard in detail, with the intent of highlighting all macroscopic and microscopic parts of code and text placement.
+A place describing a highly sought coding standard in detail, with the intent of highlighting all macroscopic and microscopic parts of code and text placement.
 
-The coding standard is C/C++ biased, but is written in the hopes being generalised enough to apply to any C-influenced language.
-
-Because of the time wasted following and being confused by multiple standards, I've developed my own standard and apply it as consistently as possible to every language I use. With this standard, following similarities takes much less thought and allows me to produce more effectively and efficiently.
+The coding standard is C/C++ biased, but is written in the hopes being generalised enough to apply to any C-influenced language. Because of the time wasted following (and being confused by) multiple standards, this coding standard is made to apply as consistently as possible to a variety of languages. With this standard, following similarities takes much less thought and should allows to produce more effectively and efficiently.
 
 ## Influences
 
@@ -10,7 +8,7 @@ Because of the time wasted following and being confused by multiple standards, I
 
 ## Suggested Start
 
-On your first read of the coding standard, I suggest getting the overall feel of my style by going through the following sections firstly, in the order listed.
+On your first read of the coding standard, it is suggested to the overall feel of the style by going through the following sections firstly, in the order listed.
 
 1. [General Whitespace](https://github.com/jrlanglois/TheJRLCodingStandard/wiki/General-Whitespace)
 2. [Language](https://github.com/jrlanglois/TheJRLCodingStandard/wiki/Language)
