@@ -56,3 +56,17 @@ private:
     bool hasCompletedFirstAction, hasCompletedSecondAction;
 };
 ```
+
+## General Comparisons
+
+Don't compare directly to `true` or `false` as this is implicit knowledge.
+```C++
+if (foo())
+    //Do stuff
+```
+
+Use the `!-operator` to check for `false` bools. Insert 1 space _after_ the exclamation point.
+```C++
+if (! bar())
+    //Do stuff
+```
