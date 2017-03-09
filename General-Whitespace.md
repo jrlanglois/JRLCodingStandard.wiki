@@ -25,7 +25,7 @@ To allow for this standard's particular formatting and placement styles, and enf
 
 ## Newline/Line Ending
 
-Configure all of your systems to use CRLF. This is to be absolutely sure your code will compile on Windows compilers. Most (if not all) *nix IDEs are compatible with it. Don't forget that [git has some settings to help cope with it](https://github.com/jrlanglois/JRLCodingStandard/wiki/General-Whitespace/_edit).
+Configure all of your systems to use CRLF. This is to be absolutely sure your code will compile on Windows compilers. Most (if not all) *nix IDEs are compatible with it. Don't forget that [git has some settings to help cope with it](https://help.github.com/articles/dealing-with-line-endings/).
 
 ### Changing Line Endings in Popular IDEs
 
