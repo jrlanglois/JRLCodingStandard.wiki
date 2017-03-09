@@ -153,13 +153,3 @@ void foo (Type a, OtherType otherA,
     //Do stuff with these parameters
 }
 ```
-
-Align templates on the line _before_ a function, method, `class` or `struct` declaration.
-```c++
-template<typename Type, typename OtherType>
-void foo (Type a, OtherType otherA,
-          Type b, OtherType otherB)
-{
-    //Do stuff with these parameters
-}
-```
