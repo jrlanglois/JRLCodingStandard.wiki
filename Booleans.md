@@ -1,6 +1,6 @@
 ## No Yoda Conditions
 
-One of my many pet-peeves. Most compilers are smart enough to catch improper or unexpected assignments in conditions, and static analysers (which you better be running regularly!) should be even better at finding such problems!
+One of many dated pet-peeves. Most compilers are smart enough to catch improper or unexpected assignments in conditions, and static analysers (which you better be running regularly!) should be even better at finding such problems!
 
 That being said - write in a more English-like structure.
 
@@ -17,7 +17,7 @@ if (0 == x)
 ```
 
 ```C++
-//This will likely throw warnings if you're using a modern compiler:
+//It is highly likely this throw warnings if you're using a modern compiler:
 if (x = 0)
     //[...]
 ```
