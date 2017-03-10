@@ -17,7 +17,9 @@ else
 {
     logSomething();
 }
+```
 
+```C++
 //...Not this:
 if (foo == "okay")
 {
