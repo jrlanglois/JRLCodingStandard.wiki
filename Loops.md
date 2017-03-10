@@ -1,7 +1,7 @@
 # Iteration
 
 Rules:
-* Always use the index-driven iteration method, unless you have a simpler iteration mechanism.
+* Always use the index-driven iteration method, unless you have a simpler iteration mechanism available to you.
 
 Always follow this convention for forward iteration:
 ```c++
@@ -11,6 +11,11 @@ for (int i = 0; i < list.size(); ++i)
 Always follow this convention for reverse iteration:
 ```c++
 for (int i = list.size(); --i >= 0;)
+```
+
+If C++11 is supported across the board, use [range-based for](http://en.cppreference.com/w/cpp/language/range-for) (assuming your container and context work safely with this mechanism.):
+```c++
+for (MyClass* item : listOfMyClass)
 ```
 
 # Intentional Infinite Loops
