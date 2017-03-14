@@ -76,6 +76,15 @@ class Foo : public Bar,
 
 ---
 
+## Destructor
+
+Only specify the destructor if:
+* The class is intended to be derived from.
+   * You must prefixing it with `virtual` in this case.
+* The class has a particular destruction sequence you need to adhere to.
+
+---
+
 ## Copyability
 
 Always disallow copyability, unless the design expects it.
