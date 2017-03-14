@@ -46,7 +46,7 @@ If a group of lines are too long, it may indicate a higher-order breakdown; spli
 
 ## Braces
 
-[Allman style](https://en.wikipedia.org/wiki/Indent_style#Allman_style), where all curly braces are on a separate line.
+[Allman style](https://en.wikipedia.org/wiki/Indent_style#Allman_style), where all curly braces are _always_ on a **separate** line.
 
 ```c++
 int foo()
