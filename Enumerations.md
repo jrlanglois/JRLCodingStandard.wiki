@@ -7,7 +7,7 @@ enum
     valueA = 0x0A,
     valueB = 0x0B,
     valueC = 0xFF,
-    valueD = 0xF0,
+    valueD = 0xF0
 };
 ```
 
