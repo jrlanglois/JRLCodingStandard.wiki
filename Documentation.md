@@ -1,6 +1,8 @@
 ## System
 
-Use [Doxygen](https://www.stack.nl/~dimitri/doxygen/manual/commands.html).
+Use [Doxygen](https://www.stack.nl/~dimitri/doxygen/manual/commands.html) for header documentation.
+
+For implementation documentation, use the basic comment systems to explain a complex or non-obvious piece of code.
 
 ## Style
 
