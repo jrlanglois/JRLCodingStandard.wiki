@@ -80,7 +80,7 @@ class Foo : public Bar,
 
 Only specify the destructor if:
 * The class is intended to be derived from.
-   * You must prefixing it with `virtual` in this case.
+   * You must prefix it with `virtual` in this case.
 * The class has a particular destruction sequence you need to adhere to.
 
 ---
