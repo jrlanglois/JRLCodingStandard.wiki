@@ -8,7 +8,7 @@ For implementation documentation, use the basic comment systems to explain a com
 
 Use two asterisks to delineate the beginning of a class, function, method or variable comment.
 
-### Rules 
+### Rules
 * Only one space must follow the `/**`.
 * The initial sentence must be a summary of the intent, or a well described intent in and of itself.
 * This summary must be written in normal sentence case and end with a period.
