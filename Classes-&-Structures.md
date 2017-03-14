@@ -153,3 +153,9 @@ Good:
 
 Bad:
 * [`boost::noncopyable`](http://www.boost.org/doc/libs/master/libs/core/doc/html/core/noncopyable.html)
+
+---
+
+## Don't use the `this` Pointer
+
+This is only for cases where you're passing the class instance down into other classes.
