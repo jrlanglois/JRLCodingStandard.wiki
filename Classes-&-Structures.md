@@ -158,4 +158,4 @@ Bad:
 
 ## Don't use the `this` Pointer
 
-This is only for cases where you're passing the class instance down into other classes.
+This is only for cases where you're passing the class instance down into other classes and functions.
