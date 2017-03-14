@@ -156,6 +156,6 @@ Bad:
 
 ---
 
-## Don't use the `this` Pointer
+## Don't Use the `this` Pointer
 
 This is only for cases where you're passing the class instance down into other classes and functions.
