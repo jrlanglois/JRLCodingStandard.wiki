@@ -5,6 +5,7 @@ The coding standard is C/C++ biased, but is written in the hopes being generalis
 ## Influences
 
 * [JUCE Coding Standard](https://www.juce.com/learn/coding-standards)
+* [ISO CPP Core Guidelines](https://github.com/isocpp/CppCoreGuidelines)
 
 ## Suggested Start
 
