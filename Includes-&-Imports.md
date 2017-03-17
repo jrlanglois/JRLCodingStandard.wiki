@@ -12,3 +12,9 @@ extern "C"
     #include <stdio.h>
 }
 ```
+
+# Sorting Rules
+
+In a header, sort the includes alphabetically, with project headers first, library headers next, and standard headers last.
+
+In an implementation file, sort the includes alphabetically, with the representative header first, and the rest following suit with the header rules.
